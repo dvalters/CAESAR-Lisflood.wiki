@@ -7,6 +7,10 @@ This wiki lists the modifications I made to the caesar-lisflood model during my 
 **January 2015**
 * Bedrock erosion. Calculates bedrock incision based on the simple stream power law of excess shear stress above a given erosion threshold.
 ```c#
-s = "Python syntax highlighting"
-print s
+// New bedrock erosion version - DAV
+double p_b = 1.5; // detach capacity exponent from CHILD
+double amount = 0; // amount of erosion into bedrock
+amount = Math.Pow(tau - bedrock_erosion_threshold, p_b) 
+  * time_factor * mult_factor * 0.000000317;
+bedrock[x, y] -= amount;
 ```
