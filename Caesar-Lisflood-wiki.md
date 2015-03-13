@@ -6,3 +6,7 @@ This wiki lists the modifications I made to the caesar-lisflood model during my 
 
 **January 2015**
 * Bedrock erosion. Calculates bedrock incision based on the simple stream power law of excess shear stress above a given erosion threshold.
+```c#
+s = "Python syntax highlighting"
+print s
+```
